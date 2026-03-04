@@ -5,7 +5,7 @@
   <img width="380" height="200" src="https://glama.ai/mcp/servers/y17zluizso/badge" alt="Quickchart-MCP-Server MCP server" />
 </a>
 
-<a href="https://smithery.ai/server/@GongRzhe/Quickchart-MCP-Server"><img alt="Smithery Badge" src="https://smithery.ai/badge/@GongRzhe/Quickchart-MCP-Server"></a> ![](https://badge.mcpx.dev?type=server 'MCP Server')
+<a href="https://smithery.ai/server/@GongRzhe/Quickchart-MCP-Server"><img alt="Smithery Badge" src="https://smithery.ai/badge/@GongRzhe/Quickchart-MCP-Server"></a> ![](https://badge.mcpx.dev?type=server 'MCP Server') [![MCP Shield](https://img.shields.io/badge/MCP_Shield-A%2B_(96)-brightgreen)](https://github.com/thuggeelya/mcp-shield)
 
 A Model Context Protocol server for generating charts using QuickChart.io
 
